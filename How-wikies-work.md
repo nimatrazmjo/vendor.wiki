@@ -1,0 +1,1 @@
+Test How wikis works
